@@ -2,20 +2,7 @@
 title: Getting started
 ---
 
-To create your own schedule, you will need activities, resources, labels and, of course, a time layout. We supply our own demo project so you can explore how all of these interact in a schedule. Simply run from the root folder:
-
- - 'node frontend/scripts/make-demo-project.mjs'
-
-To run the application itself, run from the root:
-
- - cd frontend
- - npm run tauri:dev 
-
-In case of any errors and the old local database needs to be refreshed, try running:
-
- - mv ~/.roctus/data ~/.roctus/data-old
-
-Now, back to the application itself. Opening it you will be prompted with the main screen. 
+Opening the application will prompt you with the main screen. 
 
 
 ![titleScreen](../images/mainScreen/titleScreen.png)

@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+     width="1333" height="292" viewBox="49 306 1333 292"
+     role="img" aria-labelledby="full-title full-desc">
+  <title id="full-title">ROCTUS — Full logo</title>
+  <desc id="full-desc">The green ROCTUS wordmark with Larry marking the eleventh on a desk calendar in pencil.</desc>
+
+  <!-- Both ink layers reuse the six editable letter paths below. -->
+  <g id="full-letter-ink" fill="#090f0b" stroke="#090f0b" stroke-width="6" stroke-linejoin="miter" inkscape:groupmode="layer" inkscape:label="Letter shadows and outline">
+    <use id="full-shadow" xlink:href="#full-glyphs" x="6" y="6"/>
+    <use id="full-outline" xlink:href="#full-glyphs"/>
+  </g>
+  <g id="full-wordmark" inkscape:groupmode="layer" inkscape:label="ROCTUS lettering" fill="#066a02">
+    <g id="full-glyphs" fill-rule="evenodd">
+      <path id="full-r" d="M78 353H218V377H235V458H207V482H220V499H235V545H181V522H155V482H129V545H78Z M129 395H181V434H129Z"/>
+      <path id="full-o" d="M279 353H396V377H415V515H399V522H386V545H279V522H256V377H279Z M306 401H361V487H306Z"/>
+      <path id="full-c" d="M460 353H565V377H577V406H487V482H577V527H557V545H460V522H436V377H460Z"/>
+      <path id="full-t" d="M598 353H744V406H697V545H645V406H598Z"/>
+      <path id="full-u" d="M765 353H817V487H865V353H917V515H903V522H891V545H787V522H765Z"/>
+      <path id="full-s" d="M960 353H1077V400H987V423H1056V446H1077V512H1056V527H1042V545H938V488H1025V469H960V446H938V377H960Z"/>
+    </g>
+  </g>
+
+  <g id="full-illustration" inkscape:groupmode="layer" inkscape:label="Larry and calendar"
+     transform="translate(671.8 260.8) scale(0.4)">
+    <g id="full-larry" inkscape:groupmode="layer" inkscape:label="Larry" fill="#090f0b">
+      <g id="full-body" inkscape:label="Body and curled tail">
+        <path d="M1219 273H1245V193H1375V227H1453V284H1478V303H1501V325H1523V400H1383V419H1363V630L1313 726H1160V684H1121V643H1098V556H1121V527H1194V544H1204V412H1219Z"/>
+        <path fill="#6dd258" d="M1239 293H1266V303H1356V325H1482V345H1503V380H1364V400H1345V622L1303 707H1178V665H1139V625H1118V575H1139V545H1178V563H1223V429H1239Z"/>
+        <path d="M1157 574H1178V589H1223V665H1199V625H1157Z"/>
+      </g>
+      <g id="full-markings" inkscape:label="Markings and belly">
+        <path fill="#389f29" d="M1266 453H1310V531H1266Z M1223 590H1266V665H1287V707H1223Z"/>
+        <path fill="#9be987" d="M1322 514L1345 520V652H1322Z"/>
+        <path fill="#c5f9b1" d="M1322 545H1345V649H1322Z"/>
+      </g>
+      <g id="full-eyes" inkscape:label="Eyes">
+        <path fill="#ffffff" d="M1266 215H1356V298H1266Z M1361 248H1434V320H1361Z"/>
+        <path d="M1323 275H1345V300H1323Z M1403 300H1424V322H1403Z"/>
+      </g>
+      <path id="full-arm-shadow" inkscape:label="Arm outline" d="M1345 477H1410L1440 546H1394V540H1345Z"/>
+    </g>
+
+    <g id="calendar" inkscape:groupmode="layer" inkscape:label="Calendar">
+      <defs>
+        <!-- Pixel numerals, with no font dependency. -->
+        <path id="cal-digit-0" fill-rule="evenodd"
+              d="M2 0H10V2H12V13H10V15H2V13H0V2H2Z M3 3V12H9V3Z"/>
+        <path id="cal-digit-1" d="M3 0H6V12H9V15H0V12H3V5H0V2.5H3Z"/>
+        <path id="cal-digit-2"
+              d="M0 0H10V1.5H12V7H10V9H3V12H12V15H0V8H2V6H9V3H0Z"/>
+        <path id="cal-digit-3"
+              d="M0 0H10V1.5H12V7H10V8H12V13H10V15H0V12H9V9H3V6H9V3H0Z"/>
+        <path id="cal-digit-4"
+              d="M8 0H11V7H13V10H11V15H8V10H0V7H2V5H4V3H7V6H5V7H8Z"/>
+        <path id="cal-digit-5"
+              d="M0 0H12V3H3V6H10V8H12V13H10V15H0V12H9V9H0Z"/>
+        <path id="cal-digit-6" fill-rule="evenodd"
+              d="M2 0H11V3H3V6H10V7.5H12V13H10V15H2V13H0V2H2Z M3 9V12H9V9Z"/>
+        <path id="cal-digit-7"
+              d="M0 0H12V6H9V9H6V15H3V9H5V6H9V3H0Z"/>
+        <path id="cal-digit-8" fill-rule="evenodd"
+              d="M2 0H10V2H12V6H10.5V8H12V13H10V15H2V13H0V8H1.5V6H0V2H2Z M3 3V6H9V3Z M3 9V12H9V9Z"/>
+        <path id="cal-digit-9" fill-rule="evenodd"
+              d="M2 0H10V2H12V13H10V15H3V12H9V9H2V7.5H0V2H2Z M3 3V6H9V3Z"/>
+        <g id="cal-ring">
+          <path fill="#090f0b" d="M-11 0H11V3H14V5H17V23H13V29H11V32H-11V29H-13V23H-17V5H-14V3H-11Z"/>
+          <path fill="#b9b57e" d="M-8 10H8V27H-8Z"/>
+          <path fill="#636639" d="M-4.5 13.5H4.5V23H-4.5Z"/>
+          <path fill="#1a6b30" d="M-8 23H8V27H-8Z"/>
+        </g>
+      </defs>
+      <g id="cal-stand" inkscape:label="Cover and paper">
+        <path fill="#090f0b" d="M1285.7 731L1368 572H1370V569.3H1683V572H1686V574H1688V580H1691V583H1694.5V598L1664.6 763H1285.7Z"/>
+        <path fill="#d8d399" d="M1298.7 735L1375 579H1677V586H1682V598L1653 749H1298.7Z"/>
+        <path fill="#fcf3dc" d="M1298.7 736.5L1374.8 579H1677L1646.5 736.5Z"/>
+        <path fill="#1a6b30" d="M1675.5 586H1682V598H1674Z"/>
+        <path fill="#1e8e3e" d="M1367.4 594.4L1374.8 579H1677L1674 594.4Z"/>
+      </g>
+      <g id="cal-rings" inkscape:label="Binding">
+        <use xlink:href="#cal-ring" x="1409" y="556.2"/>
+        <use xlink:href="#cal-ring" x="1565" y="556.2"/>
+        <use xlink:href="#cal-ring" x="1637" y="556.2"/>
+      </g>
+      <path id="cal-highlight" inkscape:label="Highlight day 11" fill="#4cc26b"
+            d="M1489.5 630.8H1530.7L1524.4 655.8H1481.4Z"/>
+      <g id="cal-pencil-mark" inkscape:label="Pencil mark">
+        <path fill="#4cc26b" d="M1493 617H1503V629H1489Z"/>
+        <path fill="#7fcc95" d="M1494 620H1501V623H1504V628H1493Z"/>
+      </g>
+      <g id="cal-grid" inkscape:label="Calendar grid" fill="none" stroke="#878b62" stroke-width="3.3">
+        <path d="M1375 605.5H1659.4L1634.5 730.8H1315.3Z"/>
+        <path d="M1363 630.9H1654.3 M1351 655.7H1649.4 M1339.2 680.6H1644.5 M1327.2 705.6H1639.5"/>
+        <path d="M1415.9 605.5L1363 730.8 M1456.8 605.5L1410.9 730.8 M1497.3 605.5L1456.9 730.8 M1537.6 605.5L1502.1 730.8 M1578 605.5L1545.6 730.8 M1618.4 605.5L1590.6 730.8"/>
+      </g>
+      <g id="cal-dates" inkscape:label="Days 1 to 31" fill="#64653c">
+        <g id="cal-week-1" transform="matrix(1 0 -.16 .97 0 610.8)">
+          <g id="cal-day-1" transform="translate(1387.6)"><use xlink:href="#cal-digit-1"/></g>
+          <g id="cal-day-2" transform="translate(1427.1)"><use xlink:href="#cal-digit-2"/></g>
+          <g id="cal-day-3" transform="translate(1469)"><use xlink:href="#cal-digit-3"/></g>
+          <g id="cal-day-4" transform="translate(1510)"><use xlink:href="#cal-digit-4"/></g>
+          <g id="cal-day-5" transform="translate(1550.8)"><use xlink:href="#cal-digit-5"/></g>
+          <g id="cal-day-6" transform="translate(1590.9)"><use xlink:href="#cal-digit-6"/></g>
+          <g id="cal-day-7" transform="translate(1631.4)"><use xlink:href="#cal-digit-7"/></g>
+        </g>
+        <g id="cal-week-2" transform="matrix(1 0 -.16 .97 0 635.8)">
+          <g id="cal-day-8" transform="translate(1374.4)"><use xlink:href="#cal-digit-8"/></g>
+          <g id="cal-day-9" transform="translate(1417)"><use xlink:href="#cal-digit-9"/></g>
+          <g id="cal-day-10" transform="translate(1455)"><use xlink:href="#cal-digit-1"/><use xlink:href="#cal-digit-0" x="10"/></g>
+          <g id="cal-day-11" transform="translate(1498)" fill="#090f0b"><use xlink:href="#cal-digit-1"/><use xlink:href="#cal-digit-1" x="11.5"/></g>
+          <g id="cal-day-12" transform="translate(1538.5)"><use xlink:href="#cal-digit-1"/><use xlink:href="#cal-digit-2" x="11"/></g>
+          <g id="cal-day-13" transform="translate(1580)"><use xlink:href="#cal-digit-1"/><use xlink:href="#cal-digit-3" x="10"/></g>
+          <g id="cal-day-14" transform="translate(1621.5)"><use xlink:href="#cal-digit-1"/><use xlink:href="#cal-digit-4" x="10"/></g>
+        </g>
+        <g id="cal-week-3" transform="matrix(1 0 -.16 .97 0 660.8)">
+          <g id="cal-day-15" transform="translate(1357.5)"><use xlink:href="#cal-digit-1"/><use xlink:href="#cal-digit-5" x="11"/></g>
+          <g id="cal-day-16" transform="translate(1402)"><use xlink:href="#cal-digit-1"/><use xlink:href="#cal-digit-6" x="11"/></g>
+          <g id="cal-day-17" transform="translate(1446.5)"><use xlink:href="#cal-digit-1"/><use xlink:href="#cal-digit-7" x="11"/></g>
+          <g id="cal-day-18" transform="translate(1489.5)"><use xlink:href="#cal-digit-1"/><use xlink:href="#cal-digit-8" x="11"/></g>
+          <g id="cal-day-19" transform="translate(1532)"><use xlink:href="#cal-digit-1"/><use xlink:href="#cal-digit-9" x="10"/></g>
+          <g id="cal-day-20" transform="translate(1573)"><use xlink:href="#cal-digit-2"/><use xlink:href="#cal-digit-0" x="13.5"/></g>
+          <g id="cal-day-21" transform="translate(1615)"><use xlink:href="#cal-digit-2"/><use xlink:href="#cal-digit-1" x="14.5"/></g>
+        </g>
+        <g id="cal-week-4" transform="matrix(1 0 -.16 .97 0 685.8)">
+          <g id="cal-day-22" transform="translate(1344)"><use xlink:href="#cal-digit-2"/><use xlink:href="#cal-digit-2" x="14.5"/></g>
+          <g id="cal-day-23" transform="translate(1390)"><use xlink:href="#cal-digit-2"/><use xlink:href="#cal-digit-3" x="14.5"/></g>
+          <g id="cal-day-24" transform="translate(1435)"><use xlink:href="#cal-digit-2"/><use xlink:href="#cal-digit-4" x="13.5"/></g>
+          <g id="cal-day-25" transform="translate(1479.5)"><use xlink:href="#cal-digit-2"/><use xlink:href="#cal-digit-5" x="14"/></g>
+          <g id="cal-day-26" transform="translate(1523)"><use xlink:href="#cal-digit-2"/><use xlink:href="#cal-digit-6" x="13.5"/></g>
+          <g id="cal-day-27" transform="translate(1566)"><use xlink:href="#cal-digit-2"/><use xlink:href="#cal-digit-7" x="14"/></g>
+          <g id="cal-day-28" transform="translate(1609)"><use xlink:href="#cal-digit-2"/><use xlink:href="#cal-digit-8" x="13.5"/></g>
+        </g>
+        <g id="cal-week-5" transform="matrix(1 0 -.16 .97 0 710.9)">
+          <g id="cal-day-29" transform="translate(1332.5)"><use xlink:href="#cal-digit-2"/><use xlink:href="#cal-digit-9" x="14.5"/></g>
+          <g id="cal-day-30" transform="translate(1380)"><use xlink:href="#cal-digit-3"/><use xlink:href="#cal-digit-0" x="14.5"/></g>
+          <g id="cal-day-31" transform="translate(1427.5)"><use xlink:href="#cal-digit-3"/><use xlink:href="#cal-digit-1" x="15"/></g>
+        </g>
+      </g>
+    </g>
+
+    <g id="pencil" inkscape:groupmode="layer" inkscape:label="Pencil" fill="#090f0b">
+      <path id="pencil-outline" d="M1393 433L1442 411L1446 420L1453 417L1518 568L1513 570L1511 585H1509V598H1507V606H1505V623H1500V620H1496V617H1491V614H1487V610H1481V607H1476V604H1470V601H1465V598H1459V595H1452L1385 447L1389 445L1388 439L1394 436Z"/>
+      <path id="pencil-eraser" fill="#fdd888" d="M1397 443L1444 424L1453 444L1405 465Z"/>
+      <path id="pencil-ferrule" fill="#c5c083" d="M1405 463L1452 443L1458 456L1410 477Z"/>
+      <path id="pencil-barrel" fill="#fdd706" d="M1413 486L1462 464L1506 562L1457 583Z"/>
+      <path id="pencil-wood" fill="#fee4a2" d="M1464 588L1506 570V576H1504V584H1502V590H1503V597L1486 605L1484 600H1479V597H1474V594H1467Z"/>
+    </g>
+    <g id="full-paws" inkscape:groupmode="layer" inkscape:label="Larry’s paws">
+      <path fill="#090f0b" d="M1470 489L1476 482H1490V485H1493V507H1482L1477 496H1472Z"/>
+      <path fill="#3c8d20" d="M1475 486H1487V489H1489V503H1484V496H1481V492H1475Z"/>
+      <path fill="#090f0b" d="M1390 490H1415L1421 503H1437V506H1443V527H1439V531H1421V536H1390Z"/>
+      <path fill="#6dd258" d="M1339 494H1394V506H1435V509H1438V523H1435V526H1420V533H1394V526H1376V521H1344V519L1339 518Z"/>
+      <path fill="#4a8f2f" d="M1345 521H1376V526H1353V524H1345Z"/>
+    </g>
+  </g>
+</svg>

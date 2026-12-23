@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+     width="2172" height="724" viewBox="0 0 2172 724"
+     role="img" aria-labelledby="compact-title compact-desc">
+  <title id="compact-title">ROCTUS — Compact logo</title>
+  <desc id="compact-desc">Larry the green lizard peeks over the O in the pixel lettering.</desc>
+
+  <!-- Both ink layers reuse the six editable letter paths below. -->
+  <g id="compact-letter-ink" fill="#090f0b" stroke="#090f0b" stroke-width="12" stroke-linejoin="miter" inkscape:groupmode="layer" inkscape:label="Letter shadows and outline">
+    <use id="compact-shadow" xlink:href="#compact-glyphs" x="12" y="12"/>
+    <use id="compact-outline" xlink:href="#compact-glyphs"/>
+  </g>
+  <g id="compact-wordmark" inkscape:groupmode="layer" inkscape:label="ROCTUS lettering" fill="#066a02">
+    <g id="compact-glyphs" fill-rule="evenodd">
+      <path id="compact-r" d="M71 262H328V286H338V308H361V467H313V524H338V550H349V556H361V630H265V583H219V507H174V630H71Z M174 348H262V414H174Z"/>
+      <path id="compact-o" d="M430 292H451V272H685V287H713V331H742V569H713V594H685V630H470V613H451V583H401V331H430Z M510 363H633V528H510Z"/>
+      <path id="compact-c" d="M832 262H1064V288H1074V364H898V517H1085V599H1051V630H853V613H834V583H782V322H807V288H832Z"/>
+      <path id="compact-t" d="M1114 262H1414V364H1323V630H1212V364H1114Z"/>
+      <path id="compact-u" d="M1454 262H1567V524H1658V262H1770V574H1742V601H1716V630H1522V613H1502V583H1454Z"/>
+      <path id="compact-s" d="M1860 262H2081V350H1923V399H2058V438H2071V446H2094V574H2058V601H2031V630H1810V526H1988V485H1859V449H1835V439H1810V309H1835V286H1860Z"/>
+    </g>
+  </g>
+
+  <g id="compact-larry" inkscape:groupmode="layer" inkscape:label="Larry" fill="#090f0b">
+    <g id="compact-head" inkscape:label="Head">
+      <path d="M448 43H573V84H655V141H685V159H717V177H744V245H585V261H623V272H432V211H422V122H448Z"/>
+      <path fill="#6dd258" d="M441 145H461V160H555V183H642V178H706V194H725V226H555V267H524V256L512 245H450V193H441Z"/>
+    </g>
+    <g id="compact-eyes" inkscape:label="Eyes">
+      <path fill="#ffffff" d="M468 62H555V148H468Z M569 102H636V175H569Z"/>
+      <path d="M523 125H544V149H523Z M605 153H626V176H605Z"/>
+    </g>
+    <g id="compact-paws" inkscape:label="Paws">
+      <path d="M438 256L449 245H512L524 256V298L512 309H449L438 298Z
+               M623 260L636 248H688L699 260V299L688 309H635L623 298Z"/>
+      <path fill="#69cf54" d="M450 263L455 258H507L511 262V290L507 294H497V273H489V297H474V273H465V294H454L450 290Z
+                             M636 265L640 261H682L686 265V291L683 294V273H674V297H659V273H651V294H640L636 290Z"/>
+    </g>
+  </g>
+</svg>

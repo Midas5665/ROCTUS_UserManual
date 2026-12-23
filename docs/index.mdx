@@ -1,0 +1,62 @@
+---
+title: Home
+slug: /
+---
+
+import useBaseUrl from '@docusaurus/useBaseUrl';
+
+<img
+  className="roctus-logo"
+  src={useBaseUrl('/img/roctus-full-dark-green.svg')}
+  alt="ROCTUS — Unrestricted timetabling for the overlooked"
+/>
+
+Welcome to the ROCTUS user manual. ROCTUS is a desktop application that helps
+schools, hospitals, businesses and other organisations build timetables that
+respect their real-world rules.
+
+Many institutions rely on schedules for an organised and efficient experience.
+Making one by hand is slow and error-prone: a teacher can end up in two rooms at
+once, a room can be double-booked, or a single change can break a rule nobody
+remembers. Specialised timetabling tools exist, but they often make changes
+rigid and hard to apply, and they can require specialist help.
+
+## What is ROCTUS?
+
+ROCTUS makes resource allocation and scheduling approachable. It combines:
+
+- **A visual model** of your timetable: activities, resources, labels, groups
+  and time slots that you can create and edit directly.
+- **A constraint engine** with ready-made templates and a powerful constraint
+  language (DSL) for hard rules, soft rules and weighted penalties.
+- **An automatic solver** that can place activities for you, either to find any
+  feasible timetable or to minimise the total penalty.
+- **Hands-on control** so you can drag activities onto the timetable yourself,
+  lock the ones that must stay put, and review every change a proposal makes
+  before keeping it.
+
+## Where to start
+
+| I want to... | Read |
+| --- | --- |
+| Create my first project and timetable | [Getting started](getting-started.md) |
+| Understand the words ROCTUS uses | [Concepts](concepts.md) |
+| See every step of building a timetable and common workflows | [Getting started](getting-started.md) |
+| Set up the time frame and slot layouts | [Time](guides/model/timeslots.md) |
+| Add activities to schedule | [Activities](guides/model/activities.md) |
+| Add rooms, people, equipment and requirements | [Resources](guides/model/resources.md) |
+| Organise things with tags and groups | [Labels](guides/model/labels.md) |
+| Add rules and penalties | [Creating a constraint](guides/constraints/creating-constraint.md) |
+| Fill in the timetable by hand or with the solver | [Creating a schedule](guides/schedules/creating-schedule.md) |
+| Let ROCTUS optimise the timetable | [Running the solver](guides/schedules/running-solver.md) |
+| Change colours, text size, fonts or shortcuts | [Settings](settings.md) |
+| Find a command or learn the keyboard shortcuts | [Command palette and keyboard shortcuts](command-palette.md) |
+| Fix a problem | [Troubleshooting](troubleshooting.md) |
+
+:::tip Follow the learning path
+
+New users should start with [Getting started](getting-started.md). It explains
+the complete workflow and links to each guide in the order you will normally
+need them.
+
+:::

@@ -1,0 +1,72 @@
+/* Right-hand "On this page" table of contents bar */
+.theme-doc-toc-desktop {
+  position: sticky;
+  top: calc(var(--ifm-navbar-height) + 1rem);
+  max-height: calc(100vh - var(--ifm-navbar-height) - 2rem);
+  overflow-y: auto;
+  padding-right: 0.25rem;
+}
+
+.theme-doc-toc-desktop::before {
+  content: "On this page";
+  display: block;
+  margin: 0 0 0.5rem 1rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ifm-color-emphasis-600);
+}
+
+.theme-doc-toc-desktop .table-of-contents {
+  padding-left: 0.75rem;
+  margin-bottom: 0;
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+
+.theme-doc-toc-desktop .table-of-contents__link {
+  display: block;
+  padding: 0.18rem 0;
+  border-left: 0;
+}
+
+.theme-doc-toc-desktop .table-of-contents__link--active {
+  font-weight: 600;
+}
+
+/* ROCTUS logos */
+.navbar__logo {
+  height: 2.25rem;
+}
+
+html[data-theme='dark'] .navbar__logo img {
+  padding: 3px 6px;
+  border-radius: 6px;
+  background: #f4f7f4;
+}
+
+.roctus-logo {
+  display: block;
+  width: 100%;
+  max-width: 460px;
+  height: auto;
+  margin: 0 auto 2rem;
+}
+
+html[data-theme='dark'] .roctus-logo {
+  padding: 1rem 1.25rem;
+  border-radius: 16px;
+  background: #f4f7f4;
+}
+
+/* Keep wide tables readable */
+.markdown table {
+  display: table;
+  width: 100%;
+}
+
+.markdown td code,
+.markdown th code {
+  white-space: nowrap;
+}

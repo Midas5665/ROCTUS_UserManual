@@ -10,10 +10,18 @@ There are two types of constraints: hard, which are binary rules that instantly 
 
 ## Creating your own constraint
 
-<!-- TODO screenshot: basic constraint image here -->
+
+![constraintBasic](../../../images/constraint/constraintBasic.png)
+
 By pressing "add constraint", you are prompted to customize one chosen template; the options can range from penalty scores, scaling, to which resources and group selections it affects. Additionally, you can opt for the solver/evaluator to not consider that constraint when optimizing your schedule.
 
-<!-- TODO screenshot: templateList with exampleConstraint -->
+
+![templateList](../../../images/constraint/templateList.png)
+
+![exampleConstraint](../../../images/constraint/exampleConstraint.png)
+
 Every project is automatically supplied with a few template constraints; if you wish to create your own you must go to the Templates section and select "New Template". Here you will have your chance to build and describe whatever constraint fits your situation. 
 
-<!-- TODO screenshot: yourOwnConstraint -->
+
+![yourOwnConstraint](../../../images/constraint/yourOwnConstraint.png)
+

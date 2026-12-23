@@ -8,7 +8,9 @@ We define a schedule as an arrangement in time of the activities in the projectâ
 
 ## Assembling your schedule
 
-<!-- TODO screenshot: mainImage from scheduleScreen -->
+
+![mainImage](../../../images/scheduleScreen/mainImage.png)
+
 :::tip
 
 Depending on the timeframe, you can press the arrows right below the filter button to go through all the available days.
@@ -17,7 +19,9 @@ Depending on the timeframe, you can press the arrows right below the filter butt
 
 Looking at this image, you will notice a few things: on the left bar we have all of our created activities and on the right bar the problems the application has found in our current allocation of activities, an option to check which constraints we've selected. On the top bar we have access to the solver, a filter for what we see and time perspective selector. Through the filter we can single out instances of components and their state (for example, days where the capacity of a resource is a specific value).
 
-<!-- TODO screenshot: placing -->
+
+![placing](../../../images/scheduleScreen/placing.png)
+
 Let's start with the first problems shown; the activities are not placed. Simply drag and drop them wherever on the layout. An evaluator will show you whether the placement is feasible and the penalty score it would bring. Speaking of penalty scores, you can toggle on and off your constraints from the constraints section of the right-side bar.
 
 :::tip
@@ -26,10 +30,14 @@ You can place multiple activities in overlapping timeslots (of course, if it's a
 
 :::
 
-<!-- TODO screenshot: sameTimePlacements -->
+
+![sameTimePlacements](../../../images/scheduleScreen/sameTimePlacements.png)
+
 Now for the next problems: your activities don't have resources assigned. If not placed, left click an activity, otherwise right click it; you will be prompted with a small menu in which you can assign a specific valid resource.
 
-<!-- TODO screenshot: rightClickAnActivity -->
+
+![rightClickAnActivity](../../../images/scheduleScreen/rightClickAnActivity.png)
+
 These are the basics to assembling your own schedule. Next up, we will check out the solver.
 ## Exporting a schedule
 

@@ -17,10 +17,14 @@ In case of any errors and the old local database needs to be refreshed, try runn
 
 Now, back to the application itself. Opening it you will be prompted with the main screen. 
 
-<!-- TODO screenshot: TitleScreen -->
+
+![titleScreen](../images/mainScreen/titleScreen.png)
+
 Here you can access old projects, create new ones from scratch or a template, or import the project/template yourself. Let's create an empty project for now:
 
-<!-- TODO screenshot: MainPage -->
+
+![MainPage](../images/mainScreen/MainPage.png)
+
 From here, we will guide you through every component required to make your own schedule. We suggest you check out every guide component before finishing up with "Schedule", where we will assemble said components.
 
 :::tip[Hot tips]

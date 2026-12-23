@@ -5,7 +5,7 @@ export default {
   onBrokenLinks: 'throw',
   markdown: {format: 'detect'}, // .md = plain Markdown, so { } and < need no escaping
   presets: [['classic', {
-    docs: {routeBasePath: '/', sidebarPath: './sidebars.js', editUrl: 'https://github.com/Midas5665/ROCTUS_UserManual/edit/main/site/'},
+    docs: {routeBasePath: '/', sidebarPath: './sidebars.js', editUrl: 'https://github.com/Midas5665/ROCTUS_UserManual/edit/main/'},
     blog: false,
   }]],
   themeConfig: {navbar: {title: 'Roctus Manual'}},

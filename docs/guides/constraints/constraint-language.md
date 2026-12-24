@@ -193,7 +193,7 @@ checker records them as `Capability` (`START`, `RESOURCE_CHOICE`).
 | `.availability(p: period)` | `int` | rounded down: `0` outside the resource's validity dates, else the smallest capacity of the timetable's availability windows overlapping `p` on its day, else the default capacity |
 | `.hasLabel(code: text)` | `bool` | carries resource label `code` or a descendant; `E_UNKNOWN_LABEL` |
 | `.labels` | `set<text>` *(later)* | |
-| `.related(relType: text)` | `set<resource>` | outgoing edges; undirected types include both ends. `E_UNKNOWN_RELATION` |
+| `.related(relType: text)` | `set<resource>` | outgoing edges; undirected types include both ends. `E_UNKNOWN_RELATION`. See [Relations](../model/relations.md). |
 | `.isRelated(relType: text, other: resource)` | `bool` | |
 | `.attr(code)` | typed | target `RESOURCE` |
 
@@ -257,7 +257,7 @@ Natives have one Java implementation (`eval/Natives`) and one MiniZinc implement
 | `abs(x)` | `int\|num` | | |
 | `min(a, b)`, `max(a, b)` | `int\|num` | | |
 | `lookup(t: table<Code>, k1, …)` | per table column | | §7.3; keys must be `text` or `int`; missing key is `RUNTIME_LOOKUP` |
-| `distance(a: resource, b: resource)` | `int` | | the integer attribute `distance` of the relation of type `distance` between them, `0` for the same resource; an undirected type counts both ways. A pair without one is missing (§6.1), and the ruleset report warns with `W_MISSING_DISTANCE`. `E_NO_DISTANCE` when the project has no such relation type |
+| `distance(a: resource, b: resource)` | `int` | | the integer attribute `distance` of the relation of type `distance` between them, `0` for the same resource; an undirected type counts both ways. A pair without one is missing (§6.1), and the ruleset report warns with `W_MISSING_DISTANCE`. `E_NO_DISTANCE` when the project has no such relation type. See [Relations](../model/relations.md) |
 
 ### 7.3 Tables (`ConstraintData` of kind `TABLE`)
 

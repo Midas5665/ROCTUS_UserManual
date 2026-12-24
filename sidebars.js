@@ -14,6 +14,7 @@ export default {
         'guides/model/labels',
         'guides/model/activities',
         'guides/model/resources',
+        'guides/model/relations',
         'guides/model/timeslots',
       ]),
       cat('Constraints', [
@@ -27,5 +28,13 @@ export default {
       ]),
     ]),
     'troubleshooting',
+    {
+      type: 'html',
+      defaultStyle: true,
+      value: `
+        <div class="foxy-sidebar">
+          <button type="button" class="button button--sm button--outline button--primary foxy-trigger">Feeling Foxy?</button>
+        </div>`,
+    },
   ],
 };

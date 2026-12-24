@@ -8,9 +8,9 @@ but knowing them makes the rest of the manual much easier to follow.
 ## Project
 
 A **project** is the container for everything related to one timetable: its
-model (labels, resources, activities), its time set-up, its constraints and
-its schedules. Projects are saved automatically and can be exported as a
-single file.
+model (labels, resources, relations, activities), its time set-up, its
+constraints and its schedules. Projects are saved automatically and can be
+exported as a single file.
 
 ## Activity and occurrence
 
@@ -35,6 +35,23 @@ role. A requirement can be satisfied by a **fixed resource** (a named room or
 person), by any resource carrying a **label**, or by a **dependent
 requirement** that is filled automatically based on other resources. When a
 requirement is filled, we say the resource is **assigned** to the occurrence.
+
+## Relation
+
+A **relation** connects two resources in a named way, such as "Can use"
+between a teacher and a room, or "Distance" between two sites. Each connection
+between two resources is a **link**. A relation can be **Boolean** (resources
+are linked or not) or **Integer** (each link carries a whole number, such as
+travel minutes). It can also be **different each way** (the link counts in one
+direction only) and **acyclic** (following links never returns to the start).
+
+Relations are defined on the [Relations](guides/model/relations.md) screen and
+can be read by constraints. A relation has a **code** that rules use to refer
+to it, for example `a.related("canUse")` or `distance(a, b)`.
+
+An **attribute** is a named custom field attached to a resource, activity,
+occurrence, period or relation, with a type such as text, number or true/false.
+Attributes are managed on the **Attributes** screen.
 
 ## Label and group
 

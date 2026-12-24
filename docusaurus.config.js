@@ -6,6 +6,11 @@ export default {
   baseUrl: '/ROCTUS_UserManual/',
   onBrokenLinks: 'throw',
   markdown: {format: 'detect'}, // .md = plain Markdown, so { } and < need no escaping
+  headTags: [{
+    tagName: 'script',
+    attributes: {type: 'text/javascript'},
+    innerHTML: "try{if(localStorage.getItem('roctus-manual-christmas')==='true')document.documentElement.dataset.christmas='true'}catch(e){}",
+  }],
   presets: [['classic', {
     docs: {
       routeBasePath: '/',
@@ -33,6 +38,7 @@ export default {
         {type: 'docSidebar', sidebarId: 'manual', label: 'Manual', position: 'left'},
         {to: '/settings', label: 'Settings', position: 'left'},
         {to: '/command-palette', label: 'Command palette', position: 'left'},
+        {type: 'custom-christmas', position: 'right'},
       ],
     },
     // Right-hand "On this page" table of contents on every manual page.

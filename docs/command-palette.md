@@ -19,7 +19,8 @@ press `Cmd+K`.
    | Type | Finds |
    | --- | --- |
    | `solver` | **Run solver...** |
-   | `labels` | **Labels** and **Constraints in this schedule** if the words match |
+   | `labels` | **Labels** |
+   | `relations` | **Relations** |
    | `export` | **Export** |
    | `sidebar` | **Show or hide the sidebar** |
    | `undo` | **Undo** |
@@ -66,11 +67,13 @@ any of them in [Settings → Keyboard](settings.md#keyboard).
 | Go to the schedule | `Mod+1` |
 | Go to activities | `Mod+2` |
 | Go to resources | `Mod+3` |
-| Go to time | `Mod+4` |
-| Go to labels | `Mod+5` |
-| Go to constraint templates | `Mod+6` |
-| Go to constraints in this schedule | `Mod+7` |
-| Go to groups | `Mod+8` |
+| Go to groups | `Mod+4` |
+| Go to time | `Mod+5` |
+| Go to labels | `Mod+6` |
+| Go to attributes | `Mod+7` |
+| Go to relations | `Mod+8` |
+| Go to constraint types | `Mod+9` |
+| Go to constraints in this schedule | `Mod+0` |
 | Previous schedule | `Alt+↑` |
 | Next schedule | `Alt+↓` |
 | Run the solver | `Mod+Enter` |
@@ -95,18 +98,16 @@ have no default keys. You can give them one in
 
 | Menu | Command |
 | --- | --- |
-| File | Save |
-| File | Export |
-| File | Import into project... |
-| File | Restore from backup... |
-| File | All projects |
-| File | Settings |
-| View | Show or hide the sidebar |
-| View | Schedule, Activities, Resources, Groups, Time, Labels, Constraint templates, Constraints in this schedule |
-| Schedule | Run solver... |
-| Schedule | Previous schedule, Next schedule |
-| Schedule | Previous week or day, Next week or day |
-| Schedule | Today |
+| File | Save, Versions |
+| File | Import into project..., Export, Restore from backup... |
+| File | Duplicate project, Save as template... |
+| Edit | Edit activity, Lock in place |
+| View | Calendar, Overview by resource |
+| View | Show problems |
+| View | Christmas mode |
+| Schedule | New schedule, Rename schedule, Duplicate schedule |
+| Schedule | Export as CSV, Export as iCal |
+| Schedule | Unplace everything |
 
 ## Learning shortcuts from the interface
 
@@ -118,6 +119,13 @@ have no default keys. You can give them one in
   buttons that have them.
 - Open **Mod+K** at any time to see the shortcut for every available command
   next to its name.
+- **View → Christmas mode** is a check command that switches the seasonal
+  theme on and off. It applies the pine and cranberry palette, snowfall,
+  Larry's sleigh flyby when the solver runs, parachuting gifts and a Santa hat
+  on the logo. Five quick clicks on the logo also toggle it. It has no default
+  shortcut; assign one in [Settings → Keyboard](settings.md#keyboard) if you
+  like. Effects are skipped while reduce motion is on; see
+  [Settings → Christmas mode](settings.md#christmas-mode).
 
 :::note
 

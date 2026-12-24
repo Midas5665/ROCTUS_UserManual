@@ -34,19 +34,36 @@ all projects on this installation.
 
 ### Colour scheme
 
-Choose one of three schemes:
+Choose one of four schemes:
 
 | Scheme | Best for |
 | --- | --- |
 | **Light** | Bright rooms and the default ROCTUS look |
 | **Dark** | Low-light environments and reducing glare |
 | **High contrast** | Maximum legibility for low vision or bright screens |
+| **Christmas** | A seasonal dark pine and cranberry look with festive effects |
+
+### Christmas mode
+
+**Christmas** is a seasonal scheme with dark pine backgrounds, a cranberry
+accent and frost-pale text. While it is on, light snow falls across the window,
+Larry's sleigh flies past whenever the solver runs, gifts parachute down after
+it and the ROCTUS logo wears a Santa hat.
+
+Switch it on or off with **View → Christmas mode**, or by clicking the logo five
+times quickly. This manual has the same theme: use the snowflake button in the
+top bar, or click the manual's logo five times. The choice is remembered on this
+computer.
+
+Festive effects follow the **Motion effects** setting below and your operating
+system's reduce-motion preference. With motion turned off you keep the Christmas
+colours without the snow, sleigh and gifts.
 
 ### Colours
 
 Click **Customise** next to **Colours** to open the colour editor. Changes
 apply only to the scheme that is currently selected, so you can give Light,
-Dark and High contrast their own palettes.
+Dark, High contrast and Christmas their own palettes.
 
 The editor groups colours by what they affect:
 

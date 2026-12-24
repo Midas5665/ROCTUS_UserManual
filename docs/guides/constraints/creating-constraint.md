@@ -20,7 +20,7 @@ By pressing "add constraint", you are prompted to customize one chosen template;
 
 ![exampleConstraint](../../../images/constraint/exampleConstraint.png)
 
-Every project is automatically supplied with a few template constraints; if you wish to create your own you must go to the Templates section and select "New Template". Here you will have your chance to build and describe whatever constraint fits your situation. 
+Every project is automatically supplied with a few constraint types; if you wish to create your own you must go to the **Types** section (Constraint types in the Go menu, Mod+9) and click **Add constraint type**. Here you will have your chance to build and describe whatever constraint fits your situation. To enable, tune or disable a type for the open schedule, use **In this schedule** (Mod+0).
 
 
 ![yourOwnConstraint](../../../images/constraint/yourOwnConstraint.png)

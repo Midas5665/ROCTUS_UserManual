@@ -30,7 +30,7 @@ to the **Time** screen.
 The time frame decides which days exist in your timetable. It is edited on the
 **Time** screen.
 
-1. Open **Time** from the sidebar, or press **Mod+4**.
+1. Open **Time** from the sidebar, or press **Mod+5**.
 2. In the left panel, find the **Time frame** card and click **Edit**.
 3. Choose one of the three kinds of time frame described below. You can
    switch between them freely while the frame is being edited.

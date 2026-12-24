@@ -58,6 +58,33 @@ are:
 A layout with a problem is named in the error, so you know which one to fix.
 The **Save** button is disabled while an error is present.
 
+## A relation will not save
+
+The relation editor shows the reason in a notification when saving fails. The
+usual causes are:
+
+- **The two resources are already linked.** A relation can link the same pair
+  of resources only once. Edit the existing link instead of adding it again.
+- **A resource is linked to itself.** A link must join two different resources.
+- **"Does not allow loops".** The relation has **No loops** turned on and the
+  new link would close a loop. Remove or change the link that closes it, or
+  turn **No loops** off.
+- **"Does not have numbers".** Numbers can only be stored on an **Integer**
+  relation. Change the type to Integer, or clear the number.
+- **The name is empty.** Enter a relation name before saving.
+
+If the editor shows unsaved changes when you select another relation or close
+it, confirm that you want to discard them. See
+[Relations](guides/model/relations.md).
+
+## A constraint reports an unknown relation or distance
+
+Rules read relations by the relation's **code** (not its display name). Open
+[Relations](guides/model/relations.md), check the code in the relation editor,
+and make sure the rule uses it exactly, including capitalisation. A rule that
+calls `distance(a, b)` also needs a relation type named `distance` with numbers.
+A deleted relation cannot be read by constraints until it is created again.
+
 ## Activities are not placed or need resources
 
 The problems panel on the right of the schedule lists every issue, grouped into
@@ -165,6 +192,7 @@ that section to its original values.
 
 - Review [Concepts](concepts.md) for the meaning of a term.
 - Check [Time](guides/model/timeslots.md),
+  [Relations](guides/model/relations.md),
   [Creating a constraint](guides/constraints/creating-constraint.md) and
   [Creating a schedule](guides/schedules/creating-schedule.md) for the screen
   you are working on.

@@ -27,3 +27,16 @@ When choosing dependent resource requirements, you can only choose from resource
 
 ![zoomedInDepReq](../../../images/resourceScreen/zoomedInDepReq.png)
 
+## Relations
+
+Resources can be connected to each other with **relations**, such as "Can use"
+between a teacher and a room or "Distance" between two places. In the resource
+editor, the **Relations** section lists the resource's links, grouped by
+relation, and lets you add or remove linked resources without leaving the
+resource. A relation that is different each way is split into links **from this
+resource** and **to this resource**.
+
+To create a relation type or edit links for many resources at once, open the
+[Relations](relations.md) screen (Mod+8). Constraints can read these links by
+the relation's code.
+

@@ -34,8 +34,9 @@ The workspace has the same layout on every screen:
   Rename schedule), **Settings**, and **Undo**, **Redo** and **Versions** on
   the right.
 - **Sidebar** — the screens of the project, grouped into **Model**
-  (Activities, Resources, Groups, Time, Labels), **Constraints** (Templates, In
-  this schedule) and **Schedules** (your timetables and **+ new**).
+  (Activities, Resources, Groups, Time, Labels, Attributes, Relations),
+  **Constraints** (Types, In this schedule) and **Schedules** (your timetables
+  and **New schedule**).
 - **Main area** — the screen you selected, for example the timetable grid or
   the list of activities.
 - **Status bar** — along the bottom of a schedule, showing the penalty, hard
@@ -63,8 +64,8 @@ guide; follow them in this order when starting from scratch.
 | --- | --- | --- |
 | 1. Create a project | Create an empty project, start from a template, or import an existing project. | This page |
 | 2. Set up time | Define the **time frame** (which days the timetable covers) and create **slot layouts** (the blocks of time in a day that activities can start in). | [Time](guides/model/timeslots.md) |
-| 3. Describe the model | Add **labels** to tag and group things, then create **resources** (rooms, teachers, equipment) and **activities** (lessons, meetings, shifts). | [Labels](guides/model/labels.md), [Resources](guides/model/resources.md), [Activities](guides/model/activities.md) |
-| 4. Add constraints | Use the built-in **constraint templates**, or write your own rules in the constraint language. Rules can be **hard** (must never be broken) or **soft** (add a penalty). | [Creating a constraint](guides/constraints/creating-constraint.md) |
+| 3. Describe the model | Add **labels** to tag and group things, then create **resources** (rooms, teachers, equipment), **relations** that connect resources (for example which teacher can use which room), and **activities** (lessons, meetings, shifts). | [Labels](guides/model/labels.md), [Resources](guides/model/resources.md), [Relations](guides/model/relations.md), [Activities](guides/model/activities.md) |
+| 4. Add constraints | Use the built-in **constraint types**, or write your own rules in the constraint language. Rules can be **hard** (must never be broken) or **soft** (add a penalty). | [Creating a constraint](guides/constraints/creating-constraint.md) |
 | 5. Build a schedule | Create a schedule, place activities on the timetable, assign resources, and watch the live evaluation and penalty. | [Creating a schedule](guides/schedules/creating-schedule.md) |
 | 6. Optimise and review | Lock the placements that must not move, run the **solver**, compare its proposals, and keep the solution you prefer. | [Running the solver](guides/schedules/running-solver.md) |
 
@@ -75,8 +76,8 @@ guide; follow them in this order when starting from scratch.
   - [Getting started](getting-started.md) — this page: the workspace, all
     steps and common workflows.
   - [Concepts](concepts.md) — the vocabulary used throughout the manual:
-    projects, activities, occurrences, resources, labels, time frames,
-    constraints, schedules and the solver.
+    projects, activities, occurrences, resources, relations, labels, time
+    frames, constraints, schedules and the solver.
   - [Settings](settings.md) — appearance, text, motion, keyboard shortcuts and
     project autosave.
   - [Command palette and keyboard shortcuts](command-palette.md) — find any
@@ -86,6 +87,8 @@ guide; follow them in this order when starting from scratch.
     them.
   - [Resources](guides/model/resources.md) — rooms, people, tools, capacities
     and requirements.
+  - [Relations](guides/model/relations.md) — links between resources, such as
+    who can use what or how far apart two places are.
   - [Activities](guides/model/activities.md) — the units you place in time.
   - [Time](guides/model/timeslots.md) — time frames, slot layouts and slots.
 - **Constraint guides:**
@@ -108,20 +111,23 @@ guide; follow them in this order when starting from scratch.
 ### Workflow: build a timetable from scratch
 
 1. Click **New project** on the home screen.
-2. Open **Time** (Mod+4), create a time frame, pick or build a layout, and click
+2. Open **Time** (Mod+5), create a time frame, pick or build a layout, and click
    **Save**. See [Time](guides/model/timeslots.md).
-3. Optional but recommended: open **Labels** (Mod+5) and create the tags you
+3. Optional but recommended: open **Labels** (Mod+6) and create the tags you
    will use for resources, activities, periods and occurrences.
 4. Open **Resources** (Mod+3) and add the rooms, people and equipment the
    timetable needs.
-5. Open **Activities** (Mod+2) and add the lessons, meetings or tasks to place.
-6. Open **Templates** (Mod+6) to review the built-in rules and create the
-   constraints this timetable needs. Enable them under **In this schedule**
-   (Mod+7).
-7. Create a schedule from **Schedules** in the sidebar, place activities, and
+5. Optional: open **Relations** (Mod+8) and define the links between resources
+   your rules depend on, for example who can use which room or the minutes
+   between two places. See [Relations](guides/model/relations.md).
+6. Open **Activities** (Mod+2) and add the lessons, meetings or tasks to place.
+7. Open **Constraint types** (Mod+9) to review the built-in rules and create
+   the constraints this timetable needs. Enable them under **Constraints in
+   this schedule** (Mod+0).
+8. Create a schedule from **Schedules** in the sidebar, place activities, and
    assign resources. See
    [Creating a schedule](guides/schedules/creating-schedule.md).
-8. Press **Mod+Enter** to run the solver, review the proposal, and keep the
+9. Press **Mod+Enter** to run the solver, review the proposal, and keep the
    solution. See [Running the solver](guides/schedules/running-solver.md).
 
 ### Workflow: start from a template or an existing project
@@ -167,8 +173,9 @@ guide; follow them in this order when starting from scratch.
 - Press **Mod+K** and type part of a command, such as "solver", "labels" or
   "export", then press **Enter**. See
   [Command palette and keyboard shortcuts](command-palette.md).
-- Use **Mod+1** to **Mod+8** to jump between Schedule, Activities, Resources,
-  Time, Labels, Templates, Constraints and Groups.
+- Use **Mod+1** to **Mod+0** to jump between Schedule, Activities, Resources,
+  Groups, Time, Labels, Attributes, Relations, Constraint types and Constraints
+  in this schedule.
 - Change any shortcut in [Settings → Keyboard](settings.md#keyboard).
 
 :::tip Check the guides before you need them
